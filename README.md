@@ -13,10 +13,10 @@ and flags samples that exceed a configurable sigma threshold.
 ## Screenshots
 
 **High-pass view with detected spikes**
-![High-pass with spikes](screenshots/highpass_spikes.jpg)
+![High-pass with spikes](highpass_spikes.jpg)
 
 **Raw signal**
-![Raw signal](screenshots/raw.jpg)
+![Raw signal](raw.jpg)
 
 ## Requirements
 - Xcode 16 or later
